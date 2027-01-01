@@ -65,6 +65,12 @@ body {
   color: var(--color-text);
 }
 
+.clock {
+  margin-top: 16px;
+  color: #777;
+  font-variant-numeric: tabular-nums;
+}
+
 .timer {
   margin: 40px 0;
   font-size: clamp(4rem, 22vw, 6rem);
